@@ -1,0 +1,4 @@
+provider: aws
+env:
+  - name: AWS_REGION
+    value: "us-east-1"
